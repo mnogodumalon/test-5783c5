@@ -1,0 +1,406 @@
+{
+  "appgroup_id": "690dcabaab99e38bd2ad92a5",
+  "appgroup_name": "Yoga Kursverwaltung",
+  "apps": {
+    "kursanmeldungen": {
+      "app_id": "690dca93b8d09efb3558f421",
+      "name": "Kursanmeldungen",
+      "controls": {
+        "kurs": {
+          "identifier": "kurs",
+          "label": "Kurs",
+          "type": "applookup",
+          "subtype": "select",
+          "fulltype": "applookup/select",
+          "lookup_app": "https://my.living-apps.de/rest/apps/690dca7b0f89dd1286c608f1"
+        },
+        "teilnehmer": {
+          "identifier": "teilnehmer",
+          "label": "Teilnehmer",
+          "type": "multipleapplookup",
+          "subtype": "select",
+          "fulltype": "multipleapplookup/select",
+          "lookup_app": "https://my.living-apps.de/rest/apps/690dca937c0fa483ca791dda"
+        },
+        "anmeldedatum": {
+          "identifier": "anmeldedatum",
+          "label": "Anmeldedatum",
+          "type": "date",
+          "subtype": "date",
+          "fulltype": "date/date"
+        },
+        "status": {
+          "identifier": "status",
+          "label": "Anmeldestatus",
+          "type": "lookup",
+          "subtype": "select",
+          "fulltype": "lookup/select",
+          "lookup_data": {
+            "aktiv": "Aktiv",
+            "inaktiv": "Inaktiv",
+            "warteliste": "Warteliste"
+          }
+        },
+        "bemerkungen": {
+          "identifier": "bemerkungen",
+          "label": "Bemerkungen",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea"
+        }
+      }
+    },
+    "teilnehmer": {
+      "app_id": "690dca937c0fa483ca791dda",
+      "name": "Teilnehmer",
+      "controls": {
+        "vorname": {
+          "identifier": "vorname",
+          "label": "Vorname",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "nachname": {
+          "identifier": "nachname",
+          "label": "Nachname",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "geburtsdatum": {
+          "identifier": "geburtsdatum",
+          "label": "Geburtsdatum",
+          "type": "date",
+          "subtype": "date",
+          "fulltype": "date/date"
+        },
+        "email": {
+          "identifier": "email",
+          "label": "E-Mail-Adresse",
+          "type": "string",
+          "subtype": "email",
+          "fulltype": "string/email"
+        },
+        "telefon": {
+          "identifier": "telefon",
+          "label": "Telefonnummer",
+          "type": "string",
+          "subtype": "tel",
+          "fulltype": "string/tel"
+        },
+        "strasse": {
+          "identifier": "strasse",
+          "label": "Stra\u00dfe",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "hausnummer": {
+          "identifier": "hausnummer",
+          "label": "Hausnummer",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "postleitzahl": {
+          "identifier": "postleitzahl",
+          "label": "Postleitzahl",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "stadt": {
+          "identifier": "stadt",
+          "label": "Stadt",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "notfallkontakt_name": {
+          "identifier": "notfallkontakt_name",
+          "label": "Name des Notfallkontakts",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "notfallkontakt_telefon": {
+          "identifier": "notfallkontakt_telefon",
+          "label": "Telefon des Notfallkontakts",
+          "type": "string",
+          "subtype": "tel",
+          "fulltype": "string/tel"
+        }
+      }
+    },
+    "nachrichten": {
+      "app_id": "690dca953a882ed344bf6f35",
+      "name": "Nachrichten",
+      "controls": {
+        "betreff": {
+          "identifier": "betreff",
+          "label": "Betreff",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "nachrichtentext": {
+          "identifier": "nachrichtentext",
+          "label": "Nachricht",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea"
+        },
+        "nachrichtentyp": {
+          "identifier": "nachrichtentyp",
+          "label": "Nachrichtentyp",
+          "type": "lookup",
+          "subtype": "select",
+          "fulltype": "lookup/select",
+          "lookup_data": {
+            "allgemein": "Allgemeine Nachricht",
+            "kursspezifisch": "Kursspezifische Nachricht",
+            "teilnehmerspezifisch": "Teilnehmerspezifische Nachricht"
+          }
+        },
+        "kurs_referenz": {
+          "identifier": "kurs_referenz",
+          "label": "Kurs (optional)",
+          "type": "applookup",
+          "subtype": "select",
+          "fulltype": "applookup/select",
+          "lookup_app": "https://my.living-apps.de/rest/apps/690dca7b0f89dd1286c608f1"
+        },
+        "teilnehmer_referenz": {
+          "identifier": "teilnehmer_referenz",
+          "label": "Teilnehmer (optional)",
+          "type": "applookup",
+          "subtype": "select",
+          "fulltype": "applookup/select",
+          "lookup_app": "https://my.living-apps.de/rest/apps/690dca937c0fa483ca791dda"
+        },
+        "sendedatum": {
+          "identifier": "sendedatum",
+          "label": "Sendedatum",
+          "type": "date",
+          "subtype": "datetimeminute",
+          "fulltype": "date/datetimeminute"
+        },
+        "prioritaet": {
+          "identifier": "prioritaet",
+          "label": "Priorit\u00e4t",
+          "type": "lookup",
+          "subtype": "select",
+          "fulltype": "lookup/select",
+          "lookup_data": {
+            "normal": "Normal",
+            "hoch": "Hoch",
+            "dringend": "Dringend"
+          }
+        }
+      }
+    },
+    "zahlungen": {
+      "app_id": "690dca9410581e53858c3b2c",
+      "name": "Zahlungen",
+      "controls": {
+        "kursanmeldung": {
+          "identifier": "kursanmeldung",
+          "label": "Kursanmeldung",
+          "type": "applookup",
+          "subtype": "select",
+          "fulltype": "applookup/select",
+          "lookup_app": "https://my.living-apps.de/rest/apps/690dca93b8d09efb3558f421"
+        },
+        "betrag": {
+          "identifier": "betrag",
+          "label": "Betrag (EUR)",
+          "type": "number",
+          "subtype": null,
+          "fulltype": "number",
+          "precision": null
+        },
+        "zahlungsdatum": {
+          "identifier": "zahlungsdatum",
+          "label": "Zahlungsdatum",
+          "type": "date",
+          "subtype": "date",
+          "fulltype": "date/date"
+        },
+        "zahlungsmethode": {
+          "identifier": "zahlungsmethode",
+          "label": "Zahlungsmethode",
+          "type": "lookup",
+          "subtype": "select",
+          "fulltype": "lookup/select",
+          "lookup_data": {
+            "bar": "Barzahlung",
+            "ueberweisung": "\u00dcberweisung",
+            "paypal": "PayPal",
+            "kreditkarte": "Kreditkarte",
+            "ec_karte": "EC-Karte"
+          }
+        },
+        "zahlungsstatus": {
+          "identifier": "zahlungsstatus",
+          "label": "Zahlungsstatus",
+          "type": "lookup",
+          "subtype": "select",
+          "fulltype": "lookup/select",
+          "lookup_data": {
+            "bezahlt": "Bezahlt",
+            "ausstehend": "Ausstehend",
+            "teilweise": "Teilweise bezahlt"
+          }
+        },
+        "bemerkungen_zahlung": {
+          "identifier": "bemerkungen_zahlung",
+          "label": "Bemerkungen",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea"
+        }
+      }
+    },
+    "antworten": {
+      "app_id": "690dca950d0c1707bc74bfbc",
+      "name": "Antworten",
+      "controls": {
+        "nachricht_referenz": {
+          "identifier": "nachricht_referenz",
+          "label": "Urspr\u00fcngliche Nachricht",
+          "type": "applookup",
+          "subtype": "select",
+          "fulltype": "applookup/select",
+          "lookup_app": "https://my.living-apps.de/rest/apps/690dca953a882ed344bf6f35"
+        },
+        "antworttext": {
+          "identifier": "antworttext",
+          "label": "Antwort",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea"
+        },
+        "absender": {
+          "identifier": "absender",
+          "label": "Absender",
+          "type": "lookup",
+          "subtype": "select",
+          "fulltype": "lookup/select",
+          "lookup_data": {
+            "teilnehmer": "Teilnehmer",
+            "kursleitung": "Kursleitung"
+          }
+        },
+        "antwortdatum": {
+          "identifier": "antwortdatum",
+          "label": "Antwortdatum",
+          "type": "date",
+          "subtype": "datetimeminute",
+          "fulltype": "date/datetimeminute"
+        }
+      }
+    },
+    "kurse": {
+      "app_id": "690dca7b0f89dd1286c608f1",
+      "name": "Kurse",
+      "controls": {
+        "dauer_minuten": {
+          "identifier": "dauer_minuten",
+          "label": "Dauer (Minuten)",
+          "type": "number",
+          "subtype": null,
+          "fulltype": "number",
+          "precision": null
+        },
+        "preis": {
+          "identifier": "preis",
+          "label": "Preis pro Kurs (EUR)",
+          "type": "number",
+          "subtype": null,
+          "fulltype": "number",
+          "precision": null
+        },
+        "max_teilnehmer": {
+          "identifier": "max_teilnehmer",
+          "label": "Maximale Teilnehmerzahl",
+          "type": "number",
+          "subtype": null,
+          "fulltype": "number",
+          "precision": null
+        },
+        "kursleiter": {
+          "identifier": "kursleiter",
+          "label": "Kursleiter/in",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "kursname": {
+          "identifier": "kursname",
+          "label": "Kursname",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "beschreibung": {
+          "identifier": "beschreibung",
+          "label": "Kursbeschreibung",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea"
+        },
+        "yoga_stil": {
+          "identifier": "yoga_stil",
+          "label": "Yoga-Stil",
+          "type": "lookup",
+          "subtype": "select",
+          "fulltype": "lookup/select",
+          "lookup_data": {
+            "hatha": "Hatha Yoga",
+            "vinyasa": "Vinyasa Yoga",
+            "yin": "Yin Yoga",
+            "ashtanga": "Ashtanga Yoga",
+            "kundalini": "Kundalini Yoga",
+            "restorative": "Restorative Yoga",
+            "power": "Power Yoga",
+            "bikram": "Bikram Yoga"
+          }
+        },
+        "wochentag": {
+          "identifier": "wochentag",
+          "label": "Wochentag",
+          "type": "lookup",
+          "subtype": "select",
+          "fulltype": "lookup/select",
+          "lookup_data": {
+            "montag": "Montag",
+            "dienstag": "Dienstag",
+            "mittwoch": "Mittwoch",
+            "donnerstag": "Donnerstag",
+            "freitag": "Freitag",
+            "samstag": "Samstag",
+            "sonntag": "Sonntag"
+          }
+        },
+        "uhrzeit": {
+          "identifier": "uhrzeit",
+          "label": "Uhrzeit",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        }
+      }
+    }
+  },
+  "metadata": {
+    "apps_list": [
+      "Kursanmeldungen",
+      "Teilnehmer",
+      "Nachrichten",
+      "Zahlungen",
+      "Antworten",
+      "Kurse"
+    ]
+  }
+}
